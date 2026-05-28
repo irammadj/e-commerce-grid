@@ -133,9 +133,12 @@ body {
 }
 
 .top-product {
-  background: var(--gradient-primary);
+  background-image: url(https://resource.logitech.com/w_416,h_312,ar_4:3,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/headsets/h390-usb-headset/gallery/h390-frontview-gallery-black.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   border-radius: var(--border-radius-lg);
-  color: var(--color-text-white);
+  color: black;
   padding: var(--spacing-xl);
 }
 
